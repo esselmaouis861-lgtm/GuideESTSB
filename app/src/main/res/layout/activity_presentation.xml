@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- صورة المدرسة -->
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:src="@drawable/estsb"
+            android:scaleType="centerCrop"/>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Présentation de l’EST Sidi Bennour"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="16dp"/>
+
+            <TextView
+                android:text="L’École Supérieure de Technologie de Sidi Bennour (ESTSB) est un établissement public d’enseignement supérieur situé dans la ville de Sidi Bennour. Elle fait partie de l’Université Chouaïb Doukkali d’El Jadida.
+
+Créée en 2016, l’école a pour mission de former des techniciens supérieurs qualifiés dans plusieurs domaines technologiques et de gestion.
+
+La formation dure généralement deux ans et mène à l’obtention du Diplôme Universitaire de Technologie (DUT). Les étudiants peuvent ensuite intégrer le marché du travail ou poursuivre leurs études en licence professionnelle ou dans d’autres établissements d’enseignement supérieur."
+                android:textSize="16sp"
+                android:lineSpacingExtra="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
